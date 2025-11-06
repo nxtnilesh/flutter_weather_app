@@ -45,7 +45,7 @@ A Flutter application built for the **Flutter Intern Hackathon Challenge**. The 
 
 ```bash
 # Clone this repository
-git clone <your-fork-url>
+git clone https://github.com/nxtnilesh/flutter_weather_app.git
 cd weather_app
 
 # (Optional) if project metadata folders are missing, generate them:
